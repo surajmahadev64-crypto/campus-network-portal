@@ -1,0 +1,7 @@
+# Use this file at the root of the WEBSITE-ONLY GitHub repository.
+services:
+  - type: web
+    name: campus-network-portal
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
